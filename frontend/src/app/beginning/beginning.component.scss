@@ -1,3 +1,4 @@
+
 :host {
   display: block;
 }
@@ -132,12 +133,12 @@ td.mat-column-actions {
 }
 
 td.mat-column-actions button {
-  width: 30px;
-  height: 30px;
-  min-width: 30px;
-  min-height: 30px;
+  width: 26px;
+  height: 26px;
+  min-width: 26px;
+  min-height: 26px;
   padding: 0;
-  margin: 0 3px;
+  margin: 0 2px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -149,10 +150,10 @@ td.mat-column-actions button {
 
 td.mat-column-actions button mat-icon {
   margin: 0;
-  font-size: 17px;
-  width: 17px;
-  height: 17px;
-  line-height: 17px;
+  font-size: 15px;
+  width: 15px;
+  height: 15px;
+  line-height: 15px;
   color: #fff;
 }
 
@@ -201,3 +202,62 @@ tr.mat-mdc-row:hover {
   font-size: 14px;
 }
 
+/* Paginação */
+:host ::ng-deep .mat-mdc-paginator {
+  margin-top: 0;
+  background-color: #f3edfa;
+  color: #000;
+  border-radius: 0 0 8px 8px;
+  border-bottom: 2px solid #66bb6a;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  font-size: 12px;
+}
+
+:host ::ng-deep .mat-mdc-paginator-container {
+  min-height: 48px;
+  padding: 0 16px;
+  justify-content: space-between;
+}
+
+:host ::ng-deep .mat-mdc-paginator-page-size {
+  margin-right: auto;
+}
+
+:host ::ng-deep .mat-mdc-paginator-page-size-label,
+:host ::ng-deep .mat-mdc-paginator-range-label {
+  color: #000;
+  font-size: 12px;
+}
+
+:host ::ng-deep .mat-mdc-paginator-range-actions {
+  margin-left: auto;
+}
+
+:host ::ng-deep .mat-mdc-paginator .mat-mdc-icon-button {
+  width: 30px;
+  height: 30px;
+  padding: 3px;
+  color: #000 !important;
+  opacity: 1 !important;
+}
+
+:host ::ng-deep .mat-mdc-paginator .mat-mdc-paginator-icon {
+  width: 18px;
+  fill: #000 !important;
+  opacity: 1 !important;
+}
+
+:host ::ng-deep .mat-mdc-paginator .mat-mdc-icon-button:disabled {
+  opacity: 0.45 !important;
+}
+
+:host ::ng-deep .mat-mdc-paginator .mat-mdc-select-value,
+:host ::ng-deep .mat-mdc-paginator .mat-mdc-select-arrow {
+  color: #000;
+  font-size: 12px;
+}
+
+:host ::ng-deep .mat-mdc-paginator,
+:host ::ng-deep .mat-mdc-paginator-container {
+  background-color: #f2f0f5 !important;
+}

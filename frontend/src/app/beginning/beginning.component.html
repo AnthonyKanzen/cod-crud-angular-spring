@@ -1,3 +1,4 @@
+
 <div class="container">
   <div class="page-header">
     <h1>Meus Cursos</h1>
@@ -67,5 +68,14 @@
       <tr mat-row *matRowDef="let row; columns: displayedColumns"></tr>
 
     </table>
+
+    <mat-paginator
+      [length]="totalElements"
+      [pageIndex]="pageIndex"
+      [pageSize]="pageSize"
+      [pageSizeOptions]="[5, 10, 20]"
+      (page)="onPageChange($event)"
+      showFirstLastButtons
+    />
   }
 </div>

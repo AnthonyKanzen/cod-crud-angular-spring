@@ -1,6 +1,5 @@
-
 import { Injectable } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpParams } from '@angular/common/http';
 import { delay, catchError, throwError } from 'rxjs';
 import { Beginning } from '../models/beginning';
 
@@ -12,8 +11,18 @@ export class BeginningService {
 
   constructor(private httpClient: HttpClient) {}
 
-  list() {
-    return this.httpClient.get<Beginning[]>(this.API).pipe(
+  list(page = 0, size = 10) {
+    const params = new HttpParams()
+      .set('page', page)
+      .set('size', size);
+
+    return this.httpClient.get<{
+      content: Beginning[];
+      page: number;
+      size: number;
+      totalElements: number;
+      totalPages: number;
+    }>(this.API, { params }).pipe(
       delay(400),
       catchError(error => {
         console.error('Erro ao carregar os cursos:', error);

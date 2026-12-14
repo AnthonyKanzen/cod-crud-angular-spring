@@ -1,3 +1,4 @@
+
 import { Pipe, PipeTransform } from '@angular/core';
 
 @Pipe({
@@ -5,17 +6,21 @@ import { Pipe, PipeTransform } from '@angular/core';
 })
 export class CategoriesPipe implements PipeTransform {
 
- transform(category: string): string {
-  switch (category) {
-    case 'front-end':
-      return 'code';
-    case 'back-end':
-      return 'computer';
-    case 'banco-de-dados':
-      return 'inventory_2';
-    default:
-      return 'school';
-  }
-}
+  transform(category: string): string {
+    switch (category?.toLowerCase()) {
+      case 'front-end':
+      case 'frontend':
+        return 'terminal';
 
+      case 'back-end':
+      case 'backend':
+        return 'local_cafe';
+
+      case 'banco-de-dados':
+        return 'inventory_2';
+
+      default:
+        return 'school';
+    }
+  }
 }
